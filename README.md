@@ -14,18 +14,11 @@
 
 ## `01` About
 
-<pre>
-$ whoami
-yash dingar, software engineering intern
+I build scalable full-stack applications and real-time systems with Angular, Nx and Firebase.
 
-$ cat focus.txt
-scalable full-stack apps and real-time systems
-performance / architecture / real-world impact
-
-$ stat impact
-users served ........ 2,500+
-stack ............... Angular, Nx, Firebase
-</pre>
+- Software engineering intern (Angular + Nx)
+- Built systems used by **2,500+ users**
+- Focused on performance, architecture and real-world impact
 
 ## `02` Experience
 
