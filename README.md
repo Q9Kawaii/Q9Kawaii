@@ -29,7 +29,7 @@ stack ............... Angular, Nx, Firebase
 
 ## `02` Experience
 
-| | |
+| Role | What I did |
 |---|---|
 | **Angular + Nx** | Built applications in Nx monorepos as a software engineering intern |
 | **Shine Portal** | Academic monitoring for 40+ faculty and 2,500+ students, automating about 60% of tasks |
