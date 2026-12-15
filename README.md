@@ -32,7 +32,7 @@ I build scalable full-stack applications and real-time systems with Angular, Nx 
 
 | Layer | Tools |
 |---|---|
-| **Languages** | JavaScript, TypeScript, Java, Python, C, C++ |
+| **Languages** | JavaScript, TypeScript, Java, Python |
 | **Frontend** | Angular, React, Next.js, Tailwind CSS |
 | **Backend** | Node.js, Firebase (Firestore, Auth), Supabase (PostgreSQL), REST APIs |
 | **Tools** | Git, Linux, Nx monorepo |
